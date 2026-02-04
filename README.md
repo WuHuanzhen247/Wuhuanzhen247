@@ -1,6 +1,4 @@
-# Hi there 👋 I'm Huanzhen Wu
-
-I'm a **Communication Engineering** student at the University of Electronic Science and Technology of China, Zhongshan Institute, with a strong focus on **Embedded Systems** and **Computer Networks**.
+# Hi there 👋 
 
 - 🔭 I’m currently working on **Embedded Linux development** and low-power IoT device projects.
 - 🌱 I’m currently learning **C/C++ for embedded systems**, Linux kernel fundamentals, and network protocol analysis.
